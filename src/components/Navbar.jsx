@@ -23,13 +23,11 @@ export const Navbar = () => {
           <Link to="/about" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">About</Link>
         </li>
         <li>
-          <Link to="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Services</Link>
-        </li>
-        <li>
-          <Link to="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Pricing</Link>
-        </li>
-        <li>
-          <Link to="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact</Link>
+        <Link to="/add-product">
+          <button className="bg-green-500 text-white px-4 py-2">
+            Add Product
+          </button>
+        </Link>
         </li>
       </ul>
     </div>
